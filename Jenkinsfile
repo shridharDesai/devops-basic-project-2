@@ -5,7 +5,7 @@ pipeline {
 
         stage('Clone Code') {
             steps {
-                git 'https://github.com/YOUR_USERNAME/devops-basic-project-2.git'
+                git 'https://github.com/shridharDesai/devops-basic-project-2.git'
             }
         }
 
